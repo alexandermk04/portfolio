@@ -277,6 +277,16 @@
         "link": { "label": "Visit the club", "url": "https://campus-ai-hamburg.de" }
       },
       {
+        "id": "bachelor-thesis",
+        "category": "academic",
+        "title": "Low-Dimensional Control under Embodiment Constraints: From LQR to Reinforcement Learning",
+        "org": "Bachelor's thesis",
+        "year": "2026",
+        "description": "Here I investigated whether controllers acting and observing in high-dimensional environments can profit from low-dimensional control architectures.",
+        "tags": ["Reinforcement Learning", "Control Theory", "Python"],
+        "link": { "label": "View on GitHub", "url": "https://github.com/alexandermk04/low-dimensional-control-from-lqr-to-rl" }
+      },
+      {
         "id": "portfolio",
         "category": "coding",
         "title": "This Portfolio",
